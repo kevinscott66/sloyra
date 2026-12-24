@@ -1,5 +1,7 @@
 # Слойра
 
+[English](README.en.md) · [Русский](README.md)
+
 Конструктор векторных иллюстраций из готовых SVG-предметов. Выполнен как тестовое задание для Студии Очень / Снэпбилд.
 
 [Открыть редактор](https://dobropalm.tech/demos/svg-studio/) | [Проект в портфолио](https://dobropalm.tech/ru/#sloyra)
